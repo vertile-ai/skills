@@ -1,11 +1,13 @@
 ---
 name: stemina-skin-release
-description: Prepare a STEMina seasonal skin or release pack. Use for themed TikTok and LinkedIn avatars, LinkedIn covers, Landing banners and previews, Play Champion costumes, or a gated skin launch and rollback with Vertile Flags.
+description: Prepare a STEMina seasonal skin or release pack. Use for themed TikTok and LinkedIn avatars, LinkedIn covers, Landing banners and previews, Play Champion costumes, Champion apparel and merchandise artwork, or a gated skin launch and rollback with Vertile Flags.
 ---
 
 # STEMina skin release
 
-Create a recognisable event across the social profiles, public site and the game. Follow the requested scope. An art brief can end with the exports. A request to wire and test a skin ends with rollout off. Publishing social assets, deploying code and enabling a live flag are separate actions requiring their own authorization.
+Champions are the recurring characters at the heart of STEMina. A learner should recognise the companion they study and compete with on a shirt, in a tournament or in a new season. Start with a moment from Play that a player might want to wear.
+
+Follow the requested scope. An art brief can end with the exports. A request to wire and test a skin ends with rollout off. Publishing social assets, deploying code and enabling a live flag are separate actions requiring their own authorization.
 
 ## Start with the release
 
@@ -25,7 +27,10 @@ Use [Art direction and copy-ready prompts](references/art-direction.md) for the 
 | Landing announcement | Action artwork, live release title, level and working preview action | The focal point survives the narrow strip, card and swatch crops |
 | Landing background | Wide scene with a clear central area for the real headline and composer | Check the homepage, a tool page, the preview link and exit |
 | Champions | Costume, portrait, character-specific move in three poses, three expressive close-ups and front, side and back views for every ID in `packages/shared/src/companions.ts` | Compare all twelve across Landing and Play. Check each silhouette, expression, prop and action against Classic |
+| Future apparel and merchandise | Retain the approved standalone character art and identify a small motif from each Champion's move | Hide the name and event branding. Check that the motif still recalls the character and the moment in Play |
 | Play | Dashboard artwork and announcement, Profile tiles, Companions, tutor, Arena and study surfaces | Check an earned and a locked character, a non-Koala selection, the answer flow and return to Classic |
+
+For a clothing brief, use [Champion apparel and merchandise](references/art-direction.md#6-champion-apparel-and-merchandise). A skin release can preserve the source art and motif notes without commissioning samples or launching a product.
 
 ## Wire and prove the release
 

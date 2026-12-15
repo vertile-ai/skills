@@ -66,26 +66,26 @@ Recompose the beach as a 5:4 game dashboard. Keep the original camera distance a
 
 **Champions.** “Champions” on Landing and “Companions” in Play refer to the same roster. Inspect each original `apps/web/public/assets/comp-<id>.png` first. A costume should still read in the head-and-shoulders crop. Match identities through changes of pose.
 
-| Character | Preserve | Example summer detail and expression |
-| --- | --- | --- |
-| Kora · Koala | Purple eyes, tuft and calculator | Hibiscus cap, knowing wink |
-| Pip · Platypus | Bill, flat tail and flask | Red goggles, delighted by a bubble |
-| Quinn · Quokka | Round ears and atom | Elf visor, eyes creased with laughter |
-| Echo · Echidna | Spines, magnifier and leaf | Hibiscus in the quills, intent gaze |
-| Dig · Wombat | Hard hat, incisors and battery | Ribbon on the battery, determined grin |
-| Sage · Kookaburra | Long bill, blue wing spots and book | Star lei, beak open in a laugh |
-| Frost · Little penguin | Blue eyes and thermometer | Red goggles and float, focused side glance |
-| Dash · Dingo | Tall ears and protractor | Surf lifesaver singlet, competitive smirk |
-| Spark · Possum | Curled tail and magnet | Flower and circuit top, mischievous glance |
-| Lotl · Axolotl | Frills, glasses and DNA | Tropical dress, astonishment |
-| Cleo · Cockatoo | Yellow crest, headphones and cards | Red headphones, playful wink |
-| Cap · Kangaroo | Joey, pouch and flag | Sun visor, proud look towards the joey |
+| Character | Preserve | Example summer detail and expression | Small clothing motif to try |
+| --- | --- | --- | --- |
+| Kora · Koala | Purple eyes, tuft and calculator | Hibiscus cap, knowing wink | Round ears above a calculator tracing a curve |
+| Pip · Platypus | Bill, flat tail and flask | Red goggles, delighted by a bubble | A single bubble balanced on the bill |
+| Quinn · Quokka | Round ears and atom | Elf visor, eyes creased with laughter | An atom spinning on a raised paw |
+| Echo · Echidna | Spines, magnifier and leaf | Hibiscus in the quills, intent gaze | A butterfly on a long upturned snout |
+| Dig · Wombat | Hard hat, incisors and battery | Ribbon on the battery, determined grin | A hard hat between two paws lifting a battery |
+| Sage · Kookaburra | Long bill, blue wing spots and book | Star lei, beak open in a laugh | An open book with wing-shaped pages |
+| Frost · Little penguin | Blue eyes and thermometer | Red goggles and float, focused side glance | A diving penguin in a striped float |
+| Dash · Dingo | Tall ears and protractor | Surf lifesaver singlet, competitive smirk | A leaping dingo over a protractor |
+| Spark · Possum | Curled tail and magnet | Flower and circuit top, mischievous glance | A curled tail cradling a magnet |
+| Lotl · Axolotl | Frills, glasses and DNA | Tropical dress, astonishment | Round glasses framed by six frills |
+| Cleo · Cockatoo | Yellow crest, headphones and cards | Red headphones, playful wink | A swept crest rising above headphones |
+| Cap · Kangaroo | Joey, pouch and flag | Sun visor, proud look towards the joey | A joey waving the team pennant |
 
 ```text
 Costume edit for the four supplied original full-body characters. Produce one transparent square PNG with four equal cells, two rows by two columns, in reference order left to right then top to bottom. Keep each identity, prop, species, proportions and fur or feather texture. Give each the individual costume and expression in the four attached direction lines. Show the complete figure, including toes, tails, ears and props, at about 80 percent of its cell height. Leave real transparent gutters on all sides. No cut lines, labels, backing panels, ground shadows or white outlines.
 ```
 
-Append the four relevant rows to the prompt. Approve the full figures first. Reuse them for a separate portrait pass and a reaction pass. A tiny face cut from a full body loses the details that make the outfit recognisable.
+Append the identity and costume directions for the four characters to the prompt. Reserve the motif column for separate merchandise studies. Approve the full figures first. Reuse them for a separate portrait pass and a reaction pass. A tiny face cut from a full body loses the details that make the outfit recognisable.
 
 ### Portrait sheet
 
@@ -122,3 +122,23 @@ Export runtime WebPs to `design/shared/assets/<skin>/champions/<roster-id>-<pose
 ## 5. Logo decoration
 
 Use the original 720 × 146 logo box. Put the decoration in its own transparent SVG aligned to `.skin-wordmark::after`. The Christmas example adds a cap above S, lights and a palm above ina. Draw accessories only. Check the light and dark marks in the header, sidebar and compact phone view without changing line height or intercepting clicks.
+
+## 6. Champion apparel and merchandise
+
+Pick a moment a player remembers. For example, summer Pip leans back to catch a bubble in Play. The same bubble on the tip of the bill can be a small chest emblem. The full balancing pose can span the back of a tee. A tournament edition can add the year and team on a sleeve while keeping Pip recognisable. A player could also wear the hibiscus pattern from Pip's shirt without a large character print.
+
+For each skin, keep the highest-resolution standalone figure, the original motif or garment pattern when available, the palette and the pose reference together under the Champion ID. Keep the wordmark, event text and background separate so a future collection can reuse the character. Record the native pixel dimensions. Preserve editable source files when available.
+
+### Small emblem prompt
+
+```text
+Use the supplied [Champion] in [pose] as the identity reference. Draw a standalone one-colour emblem for the left chest of a [garment]. Keep [distinctive silhouette] and [one telling detail from the move]. Use broad filled shapes and clear negative space. Check that the gesture reads with no character name. Transparent background. No garment, lettering, texture, lighting effects or mockup.
+```
+
+### Back graphic prompt
+
+```text
+Show [Champion] at the instant [specific action from Play]. Preserve the approved face, proportions, outfit and prop. Use [seasonal colours] and repeat the shape of [chest motif] in the action. Keep the silhouette intact, including the feet and tail. Compose one isolated graphic for the supplied back panel. Leave event lettering for a separate layer. No interface, scenery, garment or framing box.
+```
+
+When preparing a physical item, compare the artwork at its intended placement size on light and dark fabric. Use the supplier's template and process requirements. Redraw from the approved reference when the game crop lacks detail. Keep mockups, print artwork and embroidery stitch files clearly labelled. A screen preview alone cannot establish print or stitch quality.
