@@ -93,13 +93,31 @@ Append the four relevant rows to the prompt. Approve the full figures first. Reu
 Use the four approved costumed figures in the first image as identity references. The second image is an original in-game portrait showing the intended crop. Make one transparent square with two rows of two equal cells, in the same order as image one. Frame each head and a short collar at the same scale. Keep the full ears, crests and seasonal headwear. Bring the eyes towards the viewer and give each a distinct welcome, from an amused raised brow to a toothy grin. Keep the face readable at 44 px. Leave transparent gutters. No floating props, severed hands, circles, panels, text or shadows.
 ```
 
-### Reaction sheet
+### Signature moves
+
+Write a different three-beat action for every Champion before generating the art. Compare against `design/shared/champions/README.md`. Keep the character recognisable across outfits and give the seasonal version its own story. For example, Classic Pip adds a drop to a flask, recoils and laughs through a foam moustache. Summer Pip blows a bubble, leans back and balances it on the bill. Give Spark weight on the tail and Cleo a wing balance. Avoid twelve versions of a raised fist.
+
+Use the same column order on three separate 4:3 sheets per group. Supply the four approved costumed figures each time. Append four individual directions to the first two prompts.
 
 ```text
-Use the approved four-character costume sheet. Create one landscape 4:3 transparent sheet of twelve square cells in four columns and three rows. Give each character one column, in the original reading order. Repeat the same outfit, anatomy and hairstyle down each column. Row one, a puzzling question. Shift the gaze up, bring the brows together and touch the chin. Row two, catching a wave. Bend the knees, reach out for balance and look ahead along a small striped surfboard. Row three, a correct answer. Leap with lifted cheeks, eyes squeezed shut and paws or wings up. Adapt the gesture to each animal. Keep each figure and board completely inside its cell, with transparent margins. No scenery, labels, dividers, white rims or colour cast behind the figures.
+Draw twelve full figures on a transparent four-column, three-row sheet. Each column follows one supplied character through a move. Top row shows anticipation and gaze. Middle row shows the decisive action with a distinct silhouette and a visible change of balance. Bottom row shows the landing or payoff. Preserve proportions, clothing, prop count and lighting down each column. Fit ears, wings, tails and all props inside each square with transparent gutters. No shadow, scenery, text or cell borders.
 ```
 
-Inspect actual boundaries instead of assuming perfect quadrants. Check for crossed cells, duplicated species, extra paws and clipped props. Inspect alpha over both dark and pale swatches. Redo cloudy or tinted backgrounds before exporting. Save transparent WebP files under `design/shared/assets/<skin>/champions/<roster-id>-<pose>.webp`. For Christmas, each of the 12 IDs has `portrait`, `idle`, `think`, `surf` and `victory`. Inspect each in the browser at actual size. These are distinct illustrations. The game controls travel and timing separately.
+### Facial acting
+
+```text
+Draw twelve close-ups on a transparent four-column, three-row sheet. Use one character per column. Show the entire head and a short costume collar. Top row studies a hard question. Middle row reassures a learner after a miss. Bottom row celebrates a correct answer. Change eyelids, brows, gaze, ear angles, head tilt, cheeks and mouth shape with each beat. Give each species an individual response. Make each expression readable at 32–44 px. Keep transparent gutters around every crest and ear. No words, circles or background.
+```
+
+### Modelling reference
+
+```text
+Use one supplied figure per column on a transparent four-column, three-row sheet. Draw a relaxed neutral stance directly from the front, in strict profile facing right, then directly from the back. Hold camera height, scale, head size and floor line constant. Keep arms or wings clear of the torso. Reveal tail roots, costume seams, straps, markings and footwear. Keep worn accessories consistent. Omit handheld props and action effects. No perspective exaggeration, scene, labels or grid lines.
+```
+
+Inspect actual cell boundaries. Check for crossed cells, extra limbs, duplicate accessories and clipped props against pale and dark backgrounds. Redraw any affected cells and remove cloudy backing before exporting. Save lossless individual drawings by roster ID and outfit. Record column order and prop motion. Check alignment and resolve differences between views before using them for a rig. Distinguish illustrated poses from rendered animation and measured model views.
+
+Export runtime WebPs to `design/shared/assets/<skin>/champions/<roster-id>-<pose>.webp`. Use `ready`, `action`, `finish` for the full figures and `focus`, `encourage`, `cheering` for the close-ups. Preserve the neutral portrait, outfit, travel, thinking and victory art. Keep `front`, `side` and `back` in the design pack only.
 
 ## 5. Logo decoration
 

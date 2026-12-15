@@ -24,7 +24,7 @@ Use [Art direction and copy-ready prompts](references/art-direction.md) for the 
 | STEMina logo | Light and dark originals with a separate seasonal decoration | Preserve all seven letters, the flag and the navigation bounds |
 | Landing announcement | Action artwork, live release title, level and working preview action | The focal point survives the narrow strip, card and swatch crops |
 | Landing background | Wide scene with a clear central area for the real headline and composer | Check the homepage, a tool page, the preview link and exit |
-| Champions | Distinct costumes for every ID in `packages/shared/src/companions.ts`, including portraits and full figures | Compare all twelve across Landing and Play. Preserve species, signature props and identity |
+| Champions | Costume, portrait, character-specific move in three poses, three expressive close-ups and front, side and back views for every ID in `packages/shared/src/companions.ts` | Compare all twelve across Landing and Play. Check each silhouette, expression, prop and action against Classic |
 | Play | Dashboard artwork and announcement, Profile tiles, Companions, tutor, Arena and study surfaces | Check an earned and a locked character, a non-Koala selection, the answer flow and return to Classic |
 
 ## Wire and prove the release
@@ -35,4 +35,4 @@ On the same build, demonstrate **off → on → off** in local development. Incl
 
 ## Hand off
 
-Show the square and circle together, the cover, the actual Landing announcement and preview, the full Champion lineup and the equipped Play screen at phone and desktop sizes. Give the user the export paths, the tested flag key and environment, the unlock condition, observed results and any unverified surfaces. Save drafts, final social exports, prompts and proofs under `.artifacts/skins/<id>/`. Keep only runtime art and source changes in the product commit. Keep personal photos, private credentials and unreleased art out of this skill.
+Show the square and circle together, the cover, the actual Landing announcement and preview, the full Champion lineup and the equipped Play screen at phone and desktop sizes. Give the user the export paths, the tested flag key and environment, the unlock condition, observed results and any unverified surfaces. Save drafts, social exports, individual character studies, prompts and proofs under `.artifacts/skins/<id>/`. Keep modelling references under `design/shared/champions/turnarounds/` outside the runtime asset directory. Keep personal photos, private credentials and unreleased art out of this skill.

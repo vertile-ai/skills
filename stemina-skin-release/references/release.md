@@ -16,7 +16,7 @@ For a second gated release, extend the current Christmas-only filter and preview
 
 - **Preview** — Open `/?skin=christmas` or use “Try it”. Preview lasts for this tab. Exit restores the saved mode. A stale URL, stored preview or slow response must not bypass the gate or override a more recent user choice. “View in Play” opens the correct profile section without equipping anything.
 - **Equip** — Check below-threshold and eligible accounts. Reject an unavailable ID even if the client submits it directly. If a worn release is disabled, return Classic with the saved theme. Leave the stored selection intact so it returns when re-enabled unless the learner changed it.
-- **Champions** — Inventory every current roster ID. Check `portrait`, `idle`, `think`, `surf` (the Christmas travel pose) and `victory` against the corresponding art. Show the collection in the Landing preview, include the teaching examples and duel, then inspect Play navigation, Profile, Companions, practice, chat and Arena. Keep owned, locked and carried states explicit. A costume preview never unlocks Carry. Keep reduced motion and the separate floating companion flag intact.
+- **Champions** — Check each ID in `packages/shared/src/companions.ts` against the outfit, move and expression sheets. Update the asset glob and skin selection in `design/shared/champions.ts` together. Keep model sheets outside the glob. Verify the collection, teaching examples and duel on Landing and the matching views in Play. A costume preview never unlocks Carry. Preserve reduced motion and the separate floating companion flag.
 - **Composition** — Use shared tokens for the palette, app-specific layout for the scene and readable surfaces for controls. Check the web header, mobile mark, XP, badges, rank labels, answer options, focus and contrast. Protect lesson text and maths. Do not change progression, perks or the answer flow.
 
 ## Register a default-off flag
@@ -71,9 +71,9 @@ Use the [local console](http://127.0.0.1:10311/) on an isolated development set.
 
 Use the repository's browser QA tool in an isolated test session. Never clear a personal browser profile. During local QA, inspect the “View in Play” destination without following it to production. Open `/profile#skins` on the local Play origin instead. Do the same for links back to Landing.
 
-1. On Landing, select “Try it” and “See all 12 outfits”. Switch between Outfit, Thinking, Surfing and Victory. Compare every visible character with the roster and verify all twelve images load for each pose.
-2. In Play, equip the skin, follow the outfits link and select each portrait. Check that “Next pose” cycles through the same four states. Check a locked character and an owned one. On a phone select a character near the end and confirm the preview comes into view.
-3. Capture a narrow phone width, a tablet breakpoint and desktop. Check clipping, scroll position, distinct expressions and the remaining Classic paths. Record which checks were API-only, pose previews or live gameplay.
+1. On Landing, inspect Outfit, Ready, Action and Finish in Classic. Open the release preview and check every pose from `championPoses(skin)`. Christmas also has Thinking, Surfing and Victory. Verify twelve distinct, loaded images for each selection.
+2. In Play, equip the skin and open Companions. Select every portrait and cycle “Next pose” back to Outfit. Compare the same move on Landing. Verify owned and locked controls. On a phone select a character near the end and confirm the preview comes into view.
+3. Try a correct answer and a miss in a public lesson. Inspect the thinking face in chat, feedback in practice and the celebration on unlock. Capture a phone width, a tablet breakpoint and desktop. Report which states used a local fixture, a pose preview or live gameplay.
 4. When two releases are gated, enable only the first locally, then only the second. Confirm each announcement, preview, equip decision and set of costumes follows its own switch. Restore both local settings.
 
 ## Publish or roll back
