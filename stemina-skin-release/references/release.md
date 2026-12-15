@@ -23,7 +23,16 @@ For a second gated release, extend the current Christmas-only filter and preview
 
 Use a product-wide boolean such as `play.christmas-skin` for `christmas` and return `christmasSkin` to the clients. The flag gates release availability. The account still has to meet the unlock rule.
 
-**Local relay.** In the Vertile Flags checkout, inspect `flags/stemina/{development,staging,production}.json`. Merge this entry into each existing object for the new release, keeping unrelated keys and values intact. These files and `.private/` are local. Editing them does not publish to the hosted service.
+**Environment mapping.** Both clients use the Play API. Its server-only key selects one of two sets at `OFREP_ENDPOINT=https://flags.vertile.ai`. Keep credentials out of the client bundle, logs and prompts.
+
+| Console | Set ID | Where to configure the matching `VERTILE_FLAGS_KEY` |
+| --- | --- | --- |
+| Production | `stemina/production` | Production Play API |
+| Local | `stemina/development` | Local `apps/server/.env` |
+
+Local is the display name for the existing development set. Everyone using its key sees the same values. Do not create an additional set for the display name.
+
+**Private rehearsal.** To test a release without affecting other developers, use an isolated copy of the Vertile Flags relay. In that copy, merge the following entry into `flags/stemina/development.json` and preserve unrelated values.
 
 ```json
 {
@@ -34,19 +43,19 @@ Use a product-wide boolean such as `play.christmas-skin` for `christmas` and ret
 }
 ```
 
-Use the existing local stack or start it from the Flags checkout with `rtk docker compose up -d relay console`. Follow that checkout's setup instructions if it has never been provisioned. Point the local STEMina server's `OFREP_ENDPOINT` to `http://127.0.0.1:10310` and use the matching development `VERTILE_FLAGS_KEY` on the server only. Do not print credentials or put them in a frontend bundle.
+Follow the Flags README to provision the isolated Docker instance. Override `OFREP_ENDPOINT` with `http://127.0.0.1:10310` and supply its matching development key for the test server process only. Keep the normal local configuration pointing to the hosted service.
 
-**Hosted registration.** When authorized to add a flag, verify the target is the Vertile Flags service and read the three existing Stemina sets first. The hosted console toggles existing keys. For the current Postgres-backed service, use its authorized management connection to add missing rows only. Bind `$1` to the requested flag key. Keep registration separate from enabling the release.
+**Hosted registration.** When authorized to add a flag, verify the target is the Vertile Flags service and check both set IDs above. The hosted console toggles existing keys. For the current Postgres-backed service, use its authorized management connection to add missing rows only. Bind `$1` to the requested flag key. Keep registration separate from enabling the release.
 
 ```sql
 INSERT INTO vertile_flags.flag (set_id, key, enabled)
 SELECT id, $1, false FROM vertile_flags.flag_set
-WHERE id IN ('stemina/development', 'stemina/staging', 'stemina/production')
+WHERE id IN ('stemina/production', 'stemina/development')
 ON CONFLICT (set_id, key) DO NOTHING
 RETURNING set_id, key, enabled
 ```
 
-Read back the key in each set, including pre-existing rows. Verify the authenticated OFREP single-flag evaluation for each environment returns a boolean with no evaluation error. Use `POST /ofrep/v1/evaluate/flags/<key>`, a server-side bearer credential for that set and `{"context":{"targetingKey":"service"}}`. A fallback false on a missing key does not prove registration. Report any existing enabled value without silently changing it. Skip hosted writes for local-only requests.
+Read back the key in both sets, including pre-existing rows. Verify the authenticated OFREP single-flag evaluation for each key returns HTTP 200 and a boolean with no evaluation error. Use `POST /ofrep/v1/evaluate/flags/<key>`, a server-side bearer credential for that set and `{"context":{"targetingKey":"service"}}`. For a known off switch, a fresh SDK client with a test-only fallback of true should return false. Report any existing enabled value without silently changing it. Skip hosted writes for local-only requests.
 
 ## Rehearse on one build
 
@@ -61,7 +70,7 @@ rtk pnpm --filter landing exec vite preview --host 127.0.0.1 --port 5174
 rtk pnpm --filter web exec vite preview --host 127.0.0.1 --port 5173
 ```
 
-Use the [local console](http://127.0.0.1:10311/) on an isolated development set. Confirm the API points at loopback. Check both `rtk curl -fsS http://127.0.0.1:3100/api/skins` and `rtk curl -fsS http://127.0.0.1:5174/api/skins`. The local relay polls once per second, and Play caches the result for five seconds. Wait for the new decision and reload each page. A warm process can retain its last decision during an outage. Test a cold start with no provider if the default path changed.
+Open the [isolated console](http://127.0.0.1:10311/) and select **Local**. The default tab is Production. Confirm the test API points at loopback before changing a switch. Check both `rtk curl -fsS http://127.0.0.1:3100/api/skins` and `rtk curl -fsS http://127.0.0.1:5174/api/skins`. The local relay polls once per second, and Play caches the result for five seconds. Wait for the new decision and reload each page. A warm process can retain its last decision during an outage. Test a cold start with no provider if the default path changed.
 
 | Local state | Actual visitor and learner checks |
 | --- | --- |

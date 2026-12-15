@@ -36,7 +36,7 @@ For a clothing brief, use [Champion apparel and merchandise](references/art-dire
 
 Use [Implementation, flags and verification](references/release.md) for the code map, registration, local commands and rollout sequence. Keep Dark Mode and Light Mode available from the start. Public preview, skin unlock and Champion ownership are three different decisions. Selecting a skin changes appearance without granting a character, perk or XP.
 
-On the same build, demonstrate **off → on → off** in local development. Include the invalid direct request while off and the low-level player while on. Leave remote defaults untouched during QA. Distinguish prepared, deployed and enabled in the handoff.
+Vertile Flags has two choices. **Production** uses `stemina/production`. **Local** uses `stemina/development` and is shared by developers. Keep those set IDs when adding a flag. For a private rehearsal, use an isolated local copy of the development set and demonstrate **off → on → off** on one build. Include the invalid direct request while off and the low-level player while on. Leave hosted values untouched during QA. Distinguish prepared, deployed and enabled in the handoff.
 
 ## Hand off
 
