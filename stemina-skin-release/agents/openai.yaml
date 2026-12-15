@@ -1,0 +1,4 @@
+interface:
+  display_name: "STEMina Skin Release"
+  short_description: "Prepare STEMina skin art, rollout flags and release QA"
+  default_prompt: "Use $stemina-skin-release to prepare a new STEMina skin for social, Landing and Play, verify it locally and leave rollout off."
