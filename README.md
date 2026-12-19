@@ -58,6 +58,7 @@ You can find the full list in the [Full List](#full-list) section below.
 | `marketing-writing` | Write or rewrite marketing copy for landing pages, product intros, emails, social posts, and CTAs, leading with the strongest true claim and never inventing proof. |
 | `mission-workflow` | Run coding missions with a recommended coordinator-worker-reviewer starting shape that can expand to any number of agents as needed. |
 | [`stemina-skin-release`](stemina-skin-release/SKILL.md) | Prepare STEMina seasonal artwork, Champion outfits, social exports and a locally verified release with Vertile Flags. |
+| [`xqc-skills`](xqc-skills/SKILL.md) | Use xQc-style voice commands to coordinate coding agents, adjust parallelism and verify results. |
 
 ### App coding skills
 
