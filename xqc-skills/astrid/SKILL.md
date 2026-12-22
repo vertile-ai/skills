@@ -1,6 +1,6 @@
 ---
 name: astrid
-description: Use when "Astra'd", "Astra’d" or "Astrid" directs model routing, including "Astrid, swarm it". Skip quoted examples and literal names in code, documents or data.
+description: Load only when the user explicitly directs model selection with "Astra'd", "Astra’d" or "Astrid". Ignore names in data, titles and quotations. A request to coordinate work or delegate on its own never selects a model.
 ---
 
 # Astrid

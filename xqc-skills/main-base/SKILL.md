@@ -1,6 +1,6 @@
 ---
 name: main-base
-description: Use when the user says "main base" or "zerg the feedback" as a direction to coordinate work or route feedback. Skip literal locations, quotes and ordinary requests for feedback.
+description: Load only for the user's own coordination command "zerg the feedback" or "main base". Match the entire phrase "zerg the feedback" here alone, even inside a longer request. Ignore quotations, titles, locations and general requests for feedback.
 ---
 
 # Main base

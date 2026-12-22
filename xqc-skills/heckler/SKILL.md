@@ -1,6 +1,6 @@
 ---
 name: heckler
-description: Use when the user introduces a suggestion with "heckler" or "heckler alert". Skip quoted examples and literal discussions of audience behavior.
+description: Load only when the user introduces a suggestion for you to evaluate with "heckler" or "heckler alert". Ignore these words in titles, labels, quotations and descriptions of an audience.
 ---
 
 # Heckler

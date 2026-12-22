@@ -1,6 +1,6 @@
 ---
 name: take-one
-description: Use when "take one" or "cut" is a performance cue for a recording the user supplies. Skip ordinary trimming requests without a cue, quoted dialogue, quantities and code edits.
+description: Load only when the user gives the actual cue "take one" or "cut" to mark a performance. Without a spoken or written cue in the user's instruction, skip this skill even for a recording. Ignore dialogue, titles, quantities and editing verbs.
 ---
 
 # Take one

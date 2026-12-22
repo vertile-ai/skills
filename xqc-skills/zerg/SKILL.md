@@ -1,6 +1,6 @@
 ---
 name: zerg
-description: Use when the user commands "zerg", "zerg it", "zurg it", "zerg it hard" or "mass distributed" to maximize useful parallel effort. Skip "zerg the feedback", quoted examples, literal references and "10x" alone.
+description: Load only for a direct command to maximize parallel work. Match "zerg it", "zurg it", "zerg it hard", "mass distributed" or "zerg" as a standalone command. A longer phrase that routes feedback belongs to main-base alone. Ignore quotes, titles, literal mentions and "10x" alone.
 ---
 
 # Zerg

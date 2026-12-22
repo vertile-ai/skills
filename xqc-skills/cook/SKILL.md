@@ -1,6 +1,6 @@
 ---
 name: cook
-description: Use when the user directs you to "cook", "get cooking", "keep cooking", "giga cook" or "super mega ultra cook" on a task, including a follow-up. Skip food preparation, quoted phrases, "I overcooked" and routine implementation without a cue.
+description: Load only when the user directs you to work with "cook", "get cooking", "keep cooking", "giga cook" or "super mega ultra cook". Match a command in the current instruction or follow-up. Ignore titles, quotations, food preparation, retractions and tasks that merely involve implementation.
 ---
 
 # Cook

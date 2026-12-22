@@ -1,6 +1,6 @@
 ---
 name: swarm
-description: Load only when the user directs parallel work with "swarm it", "swarm on it", "keep swarming", "get swarming", "start mass swarming", "get everybody to work", "swarming hard", "swarm it hard", "swarm it harder", "swarm it super hard", "swarm this mega hard" or "swarm a little bit less". Ignore nouns, titles and quoted examples.
+description: Load only for a direct command to parallelize work. Ignore noun phrases, literal descriptions, titles and quoted speech. Commands include "swarm", "swarm it", "swarm on it", "start mass swarming", "swarming", "keep swarming", "get swarming", "get everybody to work", "swarming hard", "swarm it hard", "swarm it harder", "swarm it super hard", "swarm this mega hard" and "swarm a little bit less". Accept "harder" or "super hard" only as a follow-up to an active swarm.
 ---
 
 # Swarm

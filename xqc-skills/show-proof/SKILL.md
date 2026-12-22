@@ -1,6 +1,6 @@
 ---
 name: show-proof
-description: Use when the user asks for "show proof", "little updates" or "next checkpoint" as a directive to surface evidence of progress. Skip quotes, mathematical proofs and routine tasks without these cues.
+description: Load only when the user directly commands "show proof", "little updates" or "next checkpoint". Ignore words in titles, labels, examples or reported speech. Requests for evidence, citations or test results alone do not qualify.
 ---
 
 # Show proof

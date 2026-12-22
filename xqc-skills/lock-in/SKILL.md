@@ -1,6 +1,6 @@
 ---
 name: lock-in
-description: Use when the user says "lock in" as a command to focus on the current problem. Skip literal locking, fixed prices, quotes and routine debugging without the cue.
+description: Load only when the user directly tells you to "lock in" as a focus command. Ignore the phrase in titles, labels, examples or reported speech. Skip literal locking, fixed prices and ordinary troubleshooting.
 ---
 
 # Lock in

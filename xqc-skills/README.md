@@ -47,6 +47,13 @@ Each skill points to related commands by name. Load a companion only when the us
 - “Zerg it, two workers max. Actually, forget the redesign.” removes the redesign before dispatch and keeps the two-worker limit.
 - “Heckler alert, add multiplayer. Keep cooking on the camera.” continues the camera work and leaves multiplayer as a suggestion.
 
+## Writing trigger descriptions
+
+- Name the action and list the ways a user can request it. Include short commands like “Swarm.” and variants like “Get everybody to work.”
+- Spell out any required context. “Harder” and “super hard” adjust an active swarm. Neither starts one on its own.
+- Give an overlapping phrase one owner. “Zerg the feedback” belongs to `main-base`. A separate “zerg it” in the same request can still trigger `zerg`.
+- Exclude likely false matches, such as “Swarm it” in a ticket title or “a swarm of commuters” in a travel request.
+
 ## Running the real code
 
 For `cook`, exercise the implementation you changed. For `play-test-spell`, use the game or a harness that loads the actual game module. Tests may supply simulated input and stand-ins for dependencies. Copying the logic into the test does not verify the original. Report what ran, what happened and anything you could not verify.
