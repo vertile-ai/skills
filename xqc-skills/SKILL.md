@@ -1,6 +1,6 @@
 ---
 name: xqc-skills
-description: Interpret xQc-style coding commands such as "swarm it", "zerg it", "giga cook", "Astrid, swarm it" and "heckler alert" as directions for the active task. Use for actionable coding shorthand only. Skip quoted examples, discussion of slang, and unrelated uses of ordinary words.
+description: When the current user message gives any command below, load xqc-skills and look up the longest match before acting. Ignore case. Commands count inside longer tasks and follow-ups even without naming xQc. Do not read this skill for tasks without a cue, quoted examples, slang discussions, literal uses or 10x alone. Commands are swarm, swarm it, swarming, keep swarming, swarming hard, get swarming, swarm on it, start mass swarming, get everybody to work, swarm it hard, harder, super hard, swarm it harder, swarm it super hard, swarm this mega hard, zerg, zerg it, zurg it, zerg it hard, mass distributed, main base, zerg the feedback, swarm a little bit less, lock in, slop prompt, cook, get cooking, keep cooking, giga cook, super mega ultra cook, go wild, impress me, prototype it, I overcooked, forget about that, forget the redesign, play test spell, show proof, little updates, next checkpoint, Astra'd, Astra’d, Astrid, "Astrid, swarm it", heckler, heckler alert, take one, cut, do the git thing.
 ---
 
 # XQC Skills
