@@ -5,6 +5,8 @@ description: Use when the user directs parallel work with "swarm", "swarm it", "
 
 # Swarm
 
+For combined commands, match only the user’s own directives. Ignore quoted examples and cues found in skill files. Load each match at most once if installed. For a retraction such as "I overcooked", "forget about that" or "forget the redesign", load `i-overcooked` before acting. For "main base", load `main-base`. For "giga cook", load `cook`. For "show proof", load `show-proof`.
+
 Use the current request or, for a bare command, the latest unfinished task. If several targets are plausible, ask which one. Respect the user's limits on scope, workers, cost, models and permissions.
 
 - **Swarm it** — Find independent outcomes. Give each worker distinct ownership and specify what evidence to return. Keep the blocking step yourself, integrate the pieces and test the combined result.

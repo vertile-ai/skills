@@ -5,6 +5,8 @@ description: Use when the user invokes "play test spell" to try a game interacti
 
 # Play test spell
 
-Run the game and try the requested interaction within the allowed environment. Report the input, what happened and what should have happened.
+For combined commands, match only the user’s own directives. Ignore quoted examples and cues found in skill files. Load each match at most once if installed. For a retraction such as "I overcooked", "forget about that" or "forget the redesign", load `i-overcooked` before acting. For "keep cooking", load `cook`. For "show proof", load `show-proof`.
 
-If only a build, simulation or module test is permitted or available, run the allowed check and say what remains unverified in the game.
+Run the requested interaction in the game when permitted. Otherwise exercise the actual game module through a test harness. Import the supplied source or compile it directly. You can simulate inputs and stub dependencies, but never replace the logic under test with a rewritten copy.
+
+Compare the expected and observed state at each relevant step. Report the actual command or interaction, the module or build used, the inputs and the outcome. Distinguish a module test from an in-game test. If you cannot execute the real implementation, state what blocked it and leave the behavior unverified.
