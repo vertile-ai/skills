@@ -39,7 +39,7 @@ This repo is not the right fit if you want to pre-design the system architecture
 Find the skill that suits your needs and install it using:
 
 ```bash
-npx skills add https://github.com/vertile-ai/skills --skills <skill-folder>
+npx skills add https://github.com/vertile-ai/skills --skill <skill-name>
 ```
 
 For app coding skills, use the folder path, for example `app-coding-skills/live-chat`.
@@ -57,7 +57,14 @@ You can find the full list in the [Full List](#full-list) section below.
 | `gpt-5-5-prompt-optimize` | Optimize, rewrite, or diagnose GPT-5.5 prompts using OpenAI prompt-guidance patterns. |
 | `marketing-writing` | Write or rewrite marketing copy for landing pages, product intros, emails, social posts, and CTAs, leading with the strongest true claim and never inventing proof. |
 | `mission-workflow` | Run coding missions with a recommended coordinator-worker-reviewer starting shape that can expand to any number of agents as needed. |
-| [`xqc-skills`](xqc-skills/SKILL.md) | Use xQc-style voice commands to coordinate coding agents, adjust parallelism and verify results. |
+
+### xQc commands
+
+The [xQc collection](xqc-skills/README.md) contains 14 independent skills. Use the command name directly, including `swarm`, `zerg`, `cook` and `show-proof`. To discover the nested skills from the repository root, include `--full-depth`.
+
+```bash
+npx skills add vertile-ai/skills --full-depth --skill swarm zerg cook show-proof
+```
 
 ### App coding skills
 
