@@ -1,6 +1,6 @@
 ---
 name: swarm
-description: Use when the user directs parallel work with "swarm", "swarm it", "swarm on it", "start mass swarming", "swarming", "keep swarming", "get swarming" or "get everybody to work". Includes "swarming hard", "swarm it hard", "swarm it harder", "swarm it super hard", "swarm this mega hard", "harder", "super hard" and "swarm a little bit less". Match commands inside requests or follow-ups. Skip ordinary tasks, quoted phrases and literal swarms.
+description: Load only when the user directs parallel work with "swarm it", "swarm on it", "keep swarming", "get swarming", "start mass swarming", "get everybody to work", "swarming hard", "swarm it hard", "swarm it harder", "swarm it super hard", "swarm this mega hard" or "swarm a little bit less". Ignore nouns, titles and quoted examples.
 ---
 
 # Swarm
